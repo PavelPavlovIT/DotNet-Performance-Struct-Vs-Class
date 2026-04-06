@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Struct-Vs-Class/.vs
+/Struct-Vs-Class/bin
+/Struct-Vs-Class/obj
